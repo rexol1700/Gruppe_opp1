@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+    <div class="ui">
+        
+        <img src="potion.png" onclick="putItemInSlot('potion')" class="item">
+        <img src="sverd.jpg" onclick="putItemInSlot('sword')" class="item">
+        
+
+        
+        <div id=inventory class="box hidden">
+            <div id="slot1" class="slot"></div>
+            <div id="slot2" class="slot"></div>
+            <div id="slot3" class="slot"></div>
+
+        </div>
+
+    <button onclick="openInventory()">Sekk</button>
+    </div>
+
+  <script src="Inventory.js"></script>  
+</body>
+</html>
